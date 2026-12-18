@@ -20,4 +20,5 @@ SRC_URI:append = " \
     file://0007-UFS-clock-failure-restart-kernel.patch \
     file://0017-serial-qcom-geni-fix-console-tty-tx-stall.patch \
     file://0020-ASoC-qcom-q6dsp-lpass-clocks-set-drvdata-before-registering-clocks.patch \
+    file://cve/LEC-RB5N_CVE-2026-98432_ipv4-free-inet_opt-and-ireq_opt-after-RCU-grace-period.patch \
     "
